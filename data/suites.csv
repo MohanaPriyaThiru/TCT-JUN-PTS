@@ -1,3 +1,3 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","5261","POM","chromium","2026-12-30","passed","2026-12-30","","rsEcom.spec.ts","",""
-"","5709","verify Cat1","chromium","2026-12-30","passed","2026-12-30","","rsEcom.spec.ts","",""
+"","5720","verify Cat1","chromium","2026-12-31","passed","2026-12-31","","rsEcom.spec.ts","",""
+"","5510","POM","chromium","2026-12-31","passed","2026-12-31","","rsEcom.spec.ts","",""
